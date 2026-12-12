@@ -1,20 +1,20 @@
 {
   "expo": {
     "android": {
-      "package": "com.atary.personal.preview",
+      "package": "com.atary.personal.app",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#F0E8FA"
       },
-      "versionCode": 2
+      "versionCode": 3
     },
-    "name": "Atary Prueba",
+    "name": "Atary",
     "slug": "atary",
     "icon": "./assets/icon.png",
     "web": {
       "output": "single",
       "bundler": "metro"
     },
-    "version": "0.2.0"
+    "version": "0.2.1"
   }
 }

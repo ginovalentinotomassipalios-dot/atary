@@ -1,0 +1,11 @@
+export const setNotificationHandler=()=>{};
+export const getPermissionsAsync=async()=>({status:'denied',granted:false,canAskAgain:false});
+export const requestPermissionsAsync=getPermissionsAsync;
+export const addNotificationResponseReceivedListener=()=>({remove(){}});
+export const getLastNotificationResponseAsync=async()=>null;
+export const clearLastNotificationResponseAsync=async()=>{};
+export const cancelAllScheduledNotificationsAsync=async()=>{};
+export const DEFAULT_ACTION_IDENTIFIER='default';
+export const AndroidImportance={DEFAULT:3};
+export const SchedulableTriggerInputTypes={DATE:'date'};
+export const dismissNotificationAsync=async()=>{};
